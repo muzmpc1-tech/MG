@@ -1,0 +1,21 @@
+'use client';
+
+import { motion } from 'framer-motion';
+
+export const ease = [0.22, 1, 0.36, 1];
+
+export default function Reveal({ children, delay = 0, y = 40, className, as = 'div', ...rest }) {
+  const M = motion[as] || motion.div;
+  return (
+    <M
+      className={className}
+      initial={{ opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '-60px' }}
+      transition={{ duration: 1, delay, ease }}
+      {...rest}
+    >
+      {children}
+    </M>
+  );
+}
