@@ -41,11 +41,12 @@ export default function ProjectPage({ params }) {
   const meta = [
     ['Category', category?.label],
     ['Client', p.client],
+    ['Delivered with', p.company],
     ['Year', p.year],
     ['Location', p.location],
     ['Role', p.role],
     ['Tools', p.tools?.join(', ')],
-  ];
+  ].filter(([, v]) => v);
 
   return (
     <article className="case">
@@ -103,7 +104,7 @@ export default function ProjectPage({ params }) {
 
       <section className="container case-block">
         <Reveal className="case-block__label">
-          <span>03</span> My Responsibilities
+          <span>03</span> {p.company ? 'Scope of Work' : 'My Responsibilities'}
         </Reveal>
         <Reveal className="case-block__body" delay={0.05}>
           {p.responsibilities?.length ? (
@@ -149,6 +150,7 @@ export default function ProjectPage({ params }) {
         </Reveal>
         <Reveal className="case-block__body" delay={0.05}>
           <p className="lead">{p.result || <span className="tba">Final result details to be added.</span>}</p>
+          {p.credit && <p className="case-credit">{p.credit}</p>}
         </Reveal>
       </section>
 

@@ -21,7 +21,7 @@ export default function Template({ children }) {
           animate={{ opacity: 0 }}
           transition={{ duration: 0.3, delay: 0.1 }}
         >
-          MMI
+          M
         </motion.span>
       </motion.div>
       <motion.div

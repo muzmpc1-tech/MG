@@ -58,12 +58,12 @@ export const processSteps = [
 export const experience = [
   {
     phase: 'Today',
-    period: '',
-    org: '',
-    title: 'Experiential & Production Designer',
-    place: 'Dubai, UAE',
-    text: 'Leading projects end to end — concept, 3D visualization, technical documentation, production coordination and on-site installation — for clients and brands in Dubai and on international projects.',
-    tags: ['Exhibitions', 'Events', 'Brand Activations', 'Project Execution'],
+    period: 'Present',
+    org: 'Colour Dubai',
+    title: 'Technical Production Designer',
+    place: 'Al Quoz, Dubai',
+    text: 'Part of the in-house team at Colour Dubai, a production company that designs, fabricates and delivers events, retail displays, exhibitions and installations for brands across the UAE — every stage under one roof, from 3D concept to fabrication and installation.',
+    tags: ['Exhibitions', 'Events', 'Brand Activations', '3D Renders', 'Fabrication'],
   },
   {
     phase: 'Production',

@@ -28,6 +28,7 @@ export const metadata = {
   },
   description: site.description,
   keywords: [
+    'Technical Production Designer Dubai',
     'Experiential Designer Dubai',
     'Exhibition Stand Designer Dubai',
     'Production Designer UAE',

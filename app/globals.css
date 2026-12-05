@@ -665,6 +665,19 @@ ol {
 .hero__name .line > span {
   display: inline-block;
 }
+.case-credit {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hero__name .line--sub {
+  font-size: 0.42em;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+.hero__name .line--sub:nth-of-type(2) {
+  margin-top: 0.12em;
+}
 .hero__title {
   margin-top: 32px;
   font-size: clamp(14px, 1.3vw, 17px);

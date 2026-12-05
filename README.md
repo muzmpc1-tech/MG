@@ -1,6 +1,6 @@
-# Muhammad Muazzam Iqbal — Portfolio
+# Muazzam — Portfolio
 
-Premium 3D portfolio for a Dubai-based Experiential Designer & Creative Production Specialist.
+Premium 3D portfolio for a Dubai-based Technical Production Designer.
 
 **Stack:** Next.js 14 (App Router) · React 18 · Three.js / React Three Fiber · Framer Motion · Lenis smooth scroll
 

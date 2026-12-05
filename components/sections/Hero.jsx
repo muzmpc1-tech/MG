@@ -11,7 +11,7 @@ const HeroScene = dynamic(() => import('../three/HeroScene'), {
   loading: () => <div className="hero-scene hero-scene--loading" />,
 });
 
-const nameLines = ['Muhammad', 'Muazzam', 'Iqbal'];
+const nameLines = site.heroLines;
 
 export default function Hero() {
   return (
@@ -30,9 +30,11 @@ export default function Hero() {
         </motion.p>
 
         <h1 className="hero__name display">
-          <span className="sr-only">{site.name}</span>
+          <span className="sr-only">
+            {site.name} — {site.title}
+          </span>
           {nameLines.map((line, i) => (
-            <span className="line" key={line} aria-hidden="true">
+            <span className={i === 0 ? 'line' : 'line line--sub'} key={line} aria-hidden="true">
               <motion.span
                 className={i === 1 ? 'gold-italic' : undefined}
                 initial={{ y: '110%' }}
@@ -51,7 +53,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 1.25, ease }}
         >
-          Experiential Designer <span>&amp;</span> Creative Production Specialist
+          Exhibitions <span>·</span> Events <span>·</span> Brand Activations <span>·</span> Fabrication
         </motion.p>
 
         <motion.p

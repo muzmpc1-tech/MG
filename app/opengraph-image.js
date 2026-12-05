@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'Muhammad Muazzam Iqbal — Experiential Designer & Creative Production Specialist, Dubai';
+export const alt = 'Muazzam — Technical Production Designer, Dubai';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -25,9 +25,9 @@ export default function OpengraphImage() {
           DUBAI, UAE — 7+ YEARS
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
-          <div style={{ display: 'flex', fontSize: 84, lineHeight: 1 }}>Muhammad Muazzam Iqbal</div>
+          <div style={{ display: 'flex', fontSize: 84, lineHeight: 1 }}>Muazzam</div>
           <div style={{ display: 'flex', fontSize: 34, marginTop: 24, color: '#e6cf9f' }}>
-            Experiential Designer &amp; Creative Production Specialist
+            Technical Production Designer
           </div>
         </div>
         <div style={{ display: 'flex', fontSize: 26, color: '#9d978c' }}>

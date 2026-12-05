@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 // Interactive 3D exhibition-stand scene for the hero.
 // Built from primitives with real-world materials (walnut, solid surface, fabric,
@@ -46,7 +46,7 @@ function useLightboxTexture() {
     ctx.fillStyle = '#1c1a17';
     ctx.font = '500 150px Georgia, "Times New Roman", serif';
     ctx.textBaseline = 'middle';
-    ctx.fillText('MMI', 86, h * 0.44);
+    ctx.fillText('MUAZZAM', 86, h * 0.44);
 
     ctx.fillStyle = '#9a7a45';
     ctx.fillRect(90, h * 0.62, 120, 4);

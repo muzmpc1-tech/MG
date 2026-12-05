@@ -67,9 +67,11 @@ export default function About() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="lead">
-                I&apos;m Muhammad Muazzam Iqbal — a Dubai-based experiential designer with over seven years of
-                hands-on experience across graphic design, exhibition stands, interiors, 3D visualization and event
-                production.
+                I&apos;m Muazzam — a Dubai-based technical production designer with over seven years of hands-on
+                experience across exhibition stands, events, brand activations, interiors, 3D visualization and
+                fabrication drawings. Today I work with {site.company}, a Dubai production company that designs,
+                fabricates and delivers events, retail displays, exhibitions and installations for brands across the
+                UAE.
               </p>
             </Reveal>
             <Reveal delay={0.15}>

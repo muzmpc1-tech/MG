@@ -5,14 +5,18 @@
 const vercelUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL;
 
 export const site = {
-  name: 'Muhammad Muazzam Iqbal',
-  shortName: 'Muazzam Iqbal',
-  monogram: 'MMI',
-  title: 'Experiential Designer & Creative Production Specialist',
-  roles: ['Experiential Designer', 'Production Designer', '3D Visualizer', 'Creative Production Specialist'],
+  name: 'Muazzam',
+  shortName: 'Muazzam',
+  monogram: 'M',
+  title: 'Technical Production Designer',
+  // Big hero headline (each item is one line; the second is shown in gold italic).
+  heroLines: ['Muazzam', 'Technical', 'Production Designer'],
+  roles: ['Technical Production Designer', 'Exhibition & Event Design', '3D Visualization', 'Fabrication Drawings'],
   tagline: 'Turning Creative Ideas Into Real-World Experiences.',
   description:
-    'Dubai-based experiential designer with 7+ years in exhibition stand design, interior design, 3D visualization, technical drawings and event production — from first concept to final installation.',
+    'Dubai-based technical production designer with 7+ years in exhibitions, events, brand activations, 3D visualization and fabrication drawings — from first concept to final installation.',
+  // Current employer (shown in About and Experience).
+  company: 'Colour Dubai',
   location: 'Dubai, United Arab Emirates',
   locationShort: 'Dubai, UAE',
   experienceYears: 7,
@@ -21,7 +25,7 @@ export const site = {
   email: 'info.muazzamiqbal@gmail.com',
   linkedin: 'https://linkedin.com/in/muazzamdesigner/',
   // WhatsApp: international format, digits only, e.g. '971501234567'. Leave empty to hide the link.
-  whatsapp: '',
+  whatsapp: '971567985774',
 
   // Your professional photograph. Put the file in /public/images/profile/ and set the path,
   // e.g. '/images/profile/portrait.jpg'. Leave null to show the monogram placeholder.
